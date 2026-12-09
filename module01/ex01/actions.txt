@@ -1,0 +1,17 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Provide a short AUBE status update covering current status, risks, and suggestions | You (Project Manager) | Before 9:00 AM in 2 days |
+| Send matt brass 3D renders of the 3 lamps to Helena Brandt | Sofia Reyes | Within 3 days |
+| Confirm the exact number of glass globes to Aiko Nguyen to secure the carrier slot | Not explicitly assigned; coordination between You and Thomas Petit | Within 4 days |
+| Book transport for the glass globe delivery | Aiko Nguyen | Not specified; depends on quantity confirmation |
+| Hold a call with Helena Brandt, reassure her, confirm 1,500 lamps for launch according to the current plan, and seek approval for a separate delivery of 300 additional lamps | You (Project Manager) | Within the next few days |
+| Clarify the packaging file deadline and whether Helena must approve the files before printing | You (Project Manager) | Not specified |
+| Update AUBE packaging with the new Bazar Betelgeuse logo | Sofia Reyes (offered; pending confirmation) | Not specified |
+| Produce and deliver the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Deliver the initial 1,500 glass globes to Light City | Kofi Mensah (Santraginus Glass) | In 21 days |
+| Deliver 300 additional glass globes, subject to order confirmation and client agreement | Kofi Mensah (Santraginus Glass) | In 28 days, if approved |
+| Complete assembly of the 1,500 launch lamps | Thomas Petit (production; inferred) | In 35 days |
+| Transport the 1,500 assembled lamps to the client's warehouses | Aiko Nguyen (logistics; inferred) | In 38 days |
+| Clarify the discrepancy between the calculated four-day margin and Thomas's statement that there is no time margin | You / Thomas Petit | Not specified |
+| Launch the AUBE range in all 35 Bazar Betelgeuse shops | Bazar Betelgeuse | In 42 days |
+| Produce and deliver 300 additional lamps after the launch, subject to client agreement | Thomas Petit / Logistics (inferred) | In 49 days, if approved |
